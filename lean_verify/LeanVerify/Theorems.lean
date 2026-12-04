@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qmoosa_rwa_carbon_credits_engine_reentrancy_blocked
+#print axioms qmoosa_rwa_carbon_credits_engine_underpaid_rejected
+#print axioms qmoosa_rwa_carbon_credits_engine_zero_owner_rejected
+#print axioms qmoosa_rwa_carbon_credits_engine_mint_preserves_cap
+#print axioms qmoosa_rwa_carbon_credits_engine_mint_conserves_supply_diff
+end LeanVerify
